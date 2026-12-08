@@ -8,3 +8,4 @@
 - Product Hunt scheduled 2026-12-09 08:01 GMT.
 - Reddit: no post yet, legacy u/100utnas login pending, spam caution.
 - Directories in progress: Uneed, TinyLaunch, Fazier, BetaList (free only).
+- TinyLaunch free launch scheduled Mon 11 Jan pending review. Uneed draft saved, free queue paused until 1 Jan. BetaList draft only, no free queue ($39+) not submitted. SaaSHub skipped AI-agent rule. Fazier/Indie Hackers/dev.to blocked pending Google window. CrazyGames/Kongregate need HTML5 build upload. Poki needs company details. Hacker News/Newgrounds password-only skipped.
