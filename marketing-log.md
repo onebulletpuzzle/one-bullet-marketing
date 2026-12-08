@@ -10,3 +10,5 @@
 - Directories in progress: Uneed, TinyLaunch, Fazier, BetaList (free only).
 - TinyLaunch free launch scheduled Mon 11 Jan pending review. Uneed draft saved, free queue paused until 1 Jan. BetaList draft only, no free queue ($39+) not submitted. SaaSHub skipped AI-agent rule. Fazier/Indie Hackers/dev.to blocked pending Google window. CrazyGames/Kongregate need HTML5 build upload. Poki needs company details. Hacker News/Newgrounds password-only skipped.
 - User 2026-12-08 22:16: register all legal APK websites and push. Created apk-sites.md registry. Pushing APKPure/Uptodown/Softonic/APKCombo + checking APKFab/APKMonk/AndroidAPKsFree/APKMirror/AppBrain claim. Free/individual only. Verifications with user tomorrow evening.
+- APKFab not listed, upload mandatory. APKMonk unreachable. AndroidAPKsFree/APKMirror/AppBrain retry running.
+- APK check done: APKFab/APKMirror need APK upload, APKMonk unreachable, AndroidAPKsFree skipped mod site, AppBrain live claim blocked bot check.

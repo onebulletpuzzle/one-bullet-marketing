@@ -25,3 +25,8 @@ Rules: free only, individual developer only (skip organisation/DUNS), no duplica
 ## To check/register (legal APK sites)
 APKFab, APKMonk, AndroidAPKsFree, APKMirror (submit route), APKPure Submit APK, Uptodown, Aptoide, Softonic, APKCombo.
 Skip: pirated/mod APK sites, paid submission, organisation-only stores (Samsung, vivo).
+- APKFab: not listed, free upload route https://apkfab.com/upload-apk-file, APK upload mandatory first (user upload tomorrow eve).
+- APKMonk: site unreachable, no listing found.
+- AndroidAPKsFree: redirects androidapks.com, promotes modded apps, no developer route — skipped legal-only.
+- APKMirror: not listed, free Submit an APK route exists, APK upload mandatory (user upload tomorrow eve).
+- AppBrain: listing live, claim route blocked by bot check.
