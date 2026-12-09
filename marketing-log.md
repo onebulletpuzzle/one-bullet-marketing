@@ -12,14 +12,22 @@
 - User 2026-12-08 22:16: register all legal APK websites and push. Created apk-sites.md registry. Pushing APKPure/Uptodown/Softonic/APKCombo + checking APKFab/APKMonk/AndroidAPKsFree/APKMirror/AppBrain claim. Free/individual only. Verifications with user tomorrow evening.
 - APKFab not listed, upload mandatory. APKMonk unreachable. AndroidAPKsFree/APKMirror/AppBrain retry running.
 - APK check done: APKFab/APKMirror need APK upload, APKMonk unreachable, AndroidAPKsFree skipped mod site, AppBrain live claim blocked bot check.
-
-
-## 2026-12-09
-- Product Hunt live and corrected to 100 stages with correct Play/demo links: https://www.producthunt.com/products/one-bullet-physics-puzzle ; demo https://bot2trade.com/onebullet/play ; Play https://play.google.com/store/apps/details?id=com.santoshlaturkar.onebullet
-- Facebook Page and Instagram Product Hunt announcements live.
-- CrazyGames submitted and awaiting review (Game ID 205493, Basic launch).
-- Creator demo-challenge pitches sent to PocketGameplay, Block Tron, Deathhyyy, AshoftheGrove.
-- Comment check 2026-12-09: Product Hunt no human comments (only maker's pinned comment); Tumblr no comments; YouTube no comment notifications (only a like); TikTok one older comment already replied to, no new reply needed; Pinterest no engagement/comments yet; Facebook Page Product Hunt post 0 comments and Instagram recent posts 0 comments (verified by user). No replies made today.
-- Could not check: X @onebulletpuzzle (x.com returned HTTP 403 access denied in this browser, twice) and Discord NLGL/Alpha Beta Gamer posts (sign-in needed, secure login pending).
-- New post today: none posted. X was blocked (403, duplicate-check not possible) and Tumblr fallback could not be used as no saved Tumblr sign-in is available in this browser; user's secure login needed. Not a duplicate-skip.
-- README updated: Product Hunt live 2026-12-09 with URL.
+- Reddit browser task ended 2026-12-08 23:46 waiting u/100utnas sign-in; no post made. Retry only carefully with user.
+- Fazier task ended 2026-12-09 00:10 waiting Google sign-in; not submitted.
+- APK Task A ended 2026-12-09 00:17 waiting Uptodown/Softonic sign-in; APKPure feature-graphic/claim recheck outcome unverified, claim still pending per last confirmed record.
+- User unhappy free campaign 2026-12-09, wants out-of-box user growth. Sprint plan created. Snapchat account creation unavailable to Muse, no account/post.
+- Creator sprint: 30 new nano/micro creators + 10 communities researched, saved creator-sprint-2026-12-09.md. No outreach sent yet, verify live before pitching.
+- Creator pitches sent 2026-12-09 to PocketGameplay, Block Tron, Deathhyyy, AshoftheGrove (public business contacts, personalised demo challenge).
+- Snapchat reminder added to 2026-12-09 evening verification session.
+- CrazyGames: developer onboarding completed as One Bullet, no duplicate, submission started then paused by user before upload finished. No payment/exclusivity.
+- Product Hunt live 2026-12-09 https://www.producthunt.com/products/one-bullet-physics-puzzle ; announcement Facebook+Instagram live. Listing 100+ correction blocked sign-in; maker comment Play package wrong.
+- Product Hunt fixed: listing, maker comment and profile now 100 stages. Play links verified correct; earlier wrong-package report was incorrect.
+- User plan 2026-12-09: earn revenue from CrazyGames by selling/monetising HTML version in later stages.
+- Correction: One Bullet tool/engine is Godot, not ChatGPT. CrazyGames form needs Other/Godot.
+- Final correction: tools are Godot and ChatGPT.
+- 2026-12-09 CrazyGames submitted, AWAITING REVIEW, Game ID 205493, Basic launch, tools Godot+ChatGPT, menu-first landscape preview.
+- Developer name: Iramma Tegginamani (user 2026-12-09).
+- Studio name: Bot2trade Developer.
+- Developer contact email: info@bot2trade.com
+- Level24 reel live 2026-12-09: IG DgupNlJJSZ4, FB 1201330975796802, TikTok 7717290158260768022, YT Z4Fj6Gn_Q9A, X 2130650640623812674, Pinterest 277956608249603974.
+- CrazyGames REJECTED 2026-12-09 10:38 GMT: quality does not meet expectations; park until fuller polished HTML. Y8 confirmation click needed. GameDistribution registration under curation review 3-5 business days. Kongregate not submitted.
