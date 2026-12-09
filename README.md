@@ -12,7 +12,7 @@ Legally make One Bullet succeed with free marketing only, zero cost. Create post
 - Facebook Page/groups, Instagram, TikTok, YouTube, X @onebulletpuzzle, Pinterest
 - Discord onebulletpuzzle: NLGL + Alpha Beta Gamer posted
 - Tumblr https://www.tumblr.com/onebulletpuzzle
-- Product Hunt scheduled 2026-12-09 08:01 GMT
+- Product Hunt live 2026-12-09: https://www.producthunt.com/products/one-bullet-physics-puzzle
 - Game Jolt live, TapTap/AlternativeTo in review
 
 ## Files
