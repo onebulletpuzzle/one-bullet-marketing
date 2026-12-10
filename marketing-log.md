@@ -36,3 +36,5 @@
 - Daily check: Facebook Page recent posts and Instagram recent media showed 0 comments; no replies needed there.
 - X notifications could not be checked (x.com 403 access denied); Product Hunt showed only the maker comment and no unanswered human comments; Tumblr public comments were empty but activity/inbox could not be checked as sign-in was blocked (no saved login); no replies made.
 - No new X Daily Rankings post made because X was blocked (403 access denied), so the duplicate check and posting were not possible; no substitute post made elsewhere.
+- Facebook Page Daily Rankings post attempt timed out; readback confirmed not published (latest post still 2026-12-09 Level 31); not retried.
+- Pinterest: no notifications or human comments needing a reply; Daily Rankings Pin published to the One Bullet board: https://uk.pinterest.com/pin/277956608249635906/
